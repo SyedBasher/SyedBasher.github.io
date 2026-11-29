@@ -335,7 +335,7 @@ HOME_BODY = f"""
         rel="noopener">Mangrove Intelligence</a></p>
       <p class="contact"><strong>Email</strong><br>
         <a href="mailto:syed.basher@gmail.com">syed.basher@gmail.com</a></p>
-      <p class="contact"><strong>Links</strong><br>{PROFILE_LINKS}<a href="Syed_Basher_CV.pdf">CV</a></p>
+      <p class="contact"><strong>Links</strong><br>{PROFILE_LINKS}</p>
     </div>
   </section>
 
@@ -434,7 +434,6 @@ ABOUT_BODY = f"""
     Bangladesh economy. It grew out of the same frustration that runs through much of my research:
     that the numbers a decision actually turns on are often not collected, or not published in a form
     anyone can use.</p>
-  <p><a href="Syed_Basher_CV.pdf">Curriculum Vitae (PDF)</a></p>
   <h2>Education</h2>
   {timeline(EDU)}
   <h2>Positions</h2>
@@ -615,7 +614,6 @@ Current research focuses on the Bangladesh economy: regional disparity, househol
 - [Writing]({SITE}/writing.html): Newspaper columns and op-eds in English and Bangla
 - [Advisory]({SITE}/advisory.html): Commissioned projects for research institutes, development agencies and public bodies
 - [About]({SITE}/about.html): Education, positions and biography
-- [Curriculum Vitae (PDF)]({SITE}/Syed_Basher_CV.pdf)
 
 ## Profiles
 
