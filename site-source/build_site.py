@@ -378,6 +378,9 @@ HOME_BODY = f"""
     <p class="pub"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5284307"
       target="_blank" rel="noopener">Panel econometric approaches to purchasing power parity: A
       survey of methods and findings</a><br><em>Journal of Economic Surveys</em>, forthcoming.</p>
+    <p class="pub"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7784518"
+      target="_blank" rel="noopener">An open and replicable CGE model for Bangladesh, with an
+      application to energy import price shocks</a><br>with Salim Rashid. Working paper, 2026.</p>
     <p class="pub"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7422080"
       target="_blank" rel="noopener">Consumer demand systems and the welfare cost of price shocks in
       Bangladesh: Evidence from HIES 2022</a><br>with Salim Rashid. Working paper, 2026.</p>
