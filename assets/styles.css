@@ -94,8 +94,8 @@ main.wrap{padding-top:38px;padding-bottom:34px}
 }
 @media (max-width:640px){
   body{font-size:17px}
-  .frame{margin:0;border:0;box-shadow:none}
-  .wrap{padding:0 20px}
+  .frame{margin:8px;box-shadow:0 1px 6px rgba(70,66,20,.10)}
+  .wrap{padding:0 18px}
   .intro.with-photo{flex-direction:column}
   .portrait{width:150px}
   nav a{margin-left:0;margin-right:16px}
