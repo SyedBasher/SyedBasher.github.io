@@ -74,22 +74,22 @@ def pub_item(t, d, u):
     return f'<p class="pub">{link(t, u)}{det}</p>'
 
 
+HEADING = {"Published articles": "Selected published articles"}
 research_parts = []
 for sec, items in by_sec.items():
     if not items:
         continue
     inner = []
     if sec == "Published articles":
-        cur = None
+        # no year headings: the year goes at the end of each detail line instead
         for y, t, d, u in items:
-            if y != cur:
-                cur = y
-                inner.append(f'<h3 class="year">{E(y)}</h3>')
+            if y.isdigit():
+                d = f'{d.rstrip(".")}, {y}.'
             inner.append(pub_item(t, d, u))
     else:
         for y, t, d, u in items:
             inner.append(pub_item(t, d, u))
-    research_parts.append(f'<h2 id="{slug(sec)}">{E(sec)}</h2>' + ''.join(inner))
+    research_parts.append(f'<h2 id="{slug(sec)}">{E(HEADING.get(sec, sec))}</h2>' + ''.join(inner))
 research_body = ''.join(research_parts)
 
 
@@ -135,6 +135,9 @@ writing_body = ''.join(writing_parts)
 
 # --------------------------------------------------------------- advisory ---
 PROJECTS = [
+ ("2026 · HEC Paris",
+  "Statistical analysis of HEC Paris teaching evaluations",
+  ""),
  ("2026 · Bangladesh Institute of Development Studies",
   "A macroeconometric model of Bangladesh",
   "Building a macroeconometric framework that brings together the main macroeconomic series and "
