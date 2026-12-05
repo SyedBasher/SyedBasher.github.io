@@ -28,7 +28,10 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--outer);color:var(--ink);
   font-family:"Tiro Bangla","Termes","Times New Roman",Times,"Liberation Serif",Georgia,serif;
-  font-size:18px;line-height:1.55}
+  font-size:18px;line-height:1.55;
+  text-rendering:optimizeLegibility;font-kerning:normal;font-feature-settings:"kern","liga";
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%}
 a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;
   text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--link) 40%,transparent)}
 a:hover{text-decoration-color:var(--link);text-decoration-thickness:2px}
@@ -45,7 +48,13 @@ img{max-width:100%;height:auto}
 .skip{position:absolute;left:-9999px;top:0;background:var(--green);color:var(--bg);padding:8px 14px}
 .skip:focus{left:10px;top:10px}
 
-.top{background:var(--bar);border-bottom:3px solid var(--accent);padding:16px 0}
+.top{background:var(--bar);padding:16px 0;position:relative}
+/* thin dotted strip under the header and above the footer (vector, sharp on any screen) */
+.top::after,.site-foot::before{content:"";position:absolute;left:0;right:0;height:8px;
+  background:var(--bar);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='4'%3E%3Ccircle cx='3' cy='2' r='1.15'/%3E%3C/svg%3E") 0 0/6px 4px repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='4'%3E%3Ccircle cx='3' cy='2' r='1.15'/%3E%3C/svg%3E") 0 0/6px 4px repeat}
+.top::after{bottom:-10px}
+.site-foot{position:relative}
+.site-foot::before{top:-10px}
 .top .wrap{display:flex;justify-content:space-between;align-items:baseline;
   flex-wrap:wrap;gap:8px 24px}
 .top nav{margin-left:auto}
@@ -56,7 +65,7 @@ nav a:hover{opacity:1;border-bottom-color:color-mix(in srgb,var(--onbar) 45%,tra
 nav a.here{opacity:1;font-weight:700;border-bottom-color:var(--accent)}
 .top a:focus-visible{outline-color:var(--onbar)}
 
-main.wrap{padding-top:38px;padding-bottom:34px}
+main.wrap{padding-top:46px;padding-bottom:34px}
 .intro{display:flex;gap:30px;align-items:flex-start;margin-bottom:22px}
 .intro > div{flex:1;min-width:0}
 .portrait{width:190px;flex:none;border:1px solid var(--rule)}
