@@ -230,8 +230,10 @@ PROFILE_LINKS = (
 JSONLD = json.dumps({
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": SITE + "/#person",
     "name": "Syed Abul Basher",
     "url": SITE + "/",
+    "image": SITE + "/assets/portrait.jpg",
     "jobTitle": ["Economist and Independent Researcher",
                  "Founder, Mangrove Intelligence"],
     "worksFor": {"@type": "Organization", "name": "Mangrove Intelligence",
@@ -247,6 +249,7 @@ JSONLD = json.dumps({
     "sameAs": ["https://scholar.google.com/citations?user=aabMrnUAAAAJ",
                "https://orcid.org/0000-0003-3918-8285",
                "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=369204",
+               "https://www.linkedin.com/in/syed-abul-basher-577577457/",
                "https://github.com/SyedBasher",
                "https://sites.google.com/view/syedbasher"],
 }, indent=2, ensure_ascii=False)
@@ -297,9 +300,14 @@ def page(filename, title, description, body, active):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(description)}">
 <meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{SITE}/assets/portrait.jpg">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Syed Abul Basher">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(description)}">
+<meta name="twitter:image" content="{SITE}/assets/portrait.jpg">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/styles.css?v={CSS_VERSION}">
