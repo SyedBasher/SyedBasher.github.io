@@ -18,12 +18,12 @@
 :root{
   --bg:#ffffff; --ink:#26313a; --soft:#56646d; --rule:#c9d9dc;
   --green:#123f46; --link:#17616a; --tint:#eef5f6; --bar:#17616a; --onbar:#ffffff;
-  --outer:#e6eeef; --edge:#c3d3d6; --accent:#17616a; --strip:#e3f0f1; --onstrip:#1d4b52;
+  --outer:#e6eeef; --edge:#c3d3d6; --accent:#17616a; --strip:#e3f0f1; --onstrip:#1d4b52; --title:#0f5660;
 }
 @media (prefers-color-scheme: dark){
   :root{--bg:#11191b;--ink:#e3e9ea;--soft:#a5b3b6;--rule:#2c3d41;
     --green:#a9d6db;--link:#8fc9d0;--tint:#182427;--bar:#12454c;--onbar:#ffffff;
-    --outer:#0a1011;--edge:#2c3d41;--accent:#5fa9b2;--strip:#17292c;--onstrip:#cfe3e5}
+    --outer:#0a1011;--edge:#2c3d41;--accent:#5fa9b2;--strip:#17292c;--onstrip:#cfe3e5;--title:#9bd3da}
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--outer);color:var(--ink);
@@ -90,7 +90,9 @@ main.wrap{padding-top:38px;padding-bottom:34px}
 .mangrove ul.tools{margin:0 0 12px;padding-left:20px}.mangrove ul.tools li{margin:0 0 6px}
 
 .pub{margin-bottom:14px}
-.pub a{text-decoration-color:transparent}
+/* Paper titles and the strip links: a touch heavier than regular, short of bold (the font has no weight in between) */
+.pub a{color:var(--title);text-decoration-color:transparent}
+.pub a,.strip a{-webkit-text-stroke:.35px currentColor}
 .pub a:hover{text-decoration-color:var(--link)}
 .entry{margin-bottom:16px}
 .entry p{margin-bottom:2px}
@@ -149,6 +151,7 @@ main.wrap{padding-top:38px;padding-bottom:34px}
   body{font-size:11pt;color:#000;background:#fff}
   .frame{margin:0;border:0;box-shadow:none;max-width:none}
   a{color:#000;text-decoration:underline}
+  .pub a{color:#000}
   .site-foot,.top,.strip{background:none;color:#000}
   .name,.home .top h1,.home .top .role,.site-foot a,.strip a{color:#000}
 }
